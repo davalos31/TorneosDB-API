@@ -1,0 +1,36 @@
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# .NET Core
+**/bin/
+**/obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# App Settings
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+**/Logs/
+*.log
