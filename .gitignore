@@ -34,3 +34,16 @@ appsettings.Production.json
 # Logs
 **/Logs/
 *.log
+
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+**/appsettings.Development.json
+**/appsettings.*.json
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store

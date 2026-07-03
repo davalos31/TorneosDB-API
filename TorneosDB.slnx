@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TorneosDB.Application/TorneosDB.Application.csproj" />
+    <Project Path="src/TorneosDB.DbUp/TorneosDB.DbUp.csproj" />
+    <Project Path="src/TorneosDB.Domain/TorneosDB.Domain.csproj" />
+    <Project Path="src/TorneosDB.Infrastructure/TorneosDB.Infrastructure.csproj" />
+    <Project Path="src/TorneosDB.Persistence/TorneosDB.Persistence.csproj" />
+    <Project Path="src/TorneosDB.WebAPI/TorneosDB.WebAPI.csproj" />
+  </Folder>
+</Solution>

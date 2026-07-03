@@ -1,0 +1,6 @@
+@TorneosDB.WebAPI_HostAddress = http://localhost:5232
+
+GET {{TorneosDB.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
